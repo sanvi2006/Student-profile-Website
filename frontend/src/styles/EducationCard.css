@@ -1,0 +1,54 @@
+
+.education-card {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 25px;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 12px;
+  border-left: 5px solid #2563eb;
+  box-shadow: 0 5px 18px rgba(15, 23, 42, 0.07);
+  transition: transform 0.3s ease;
+}
+
+.education-card:hover {
+  transform: translateY(-4px);
+}
+
+.education-year {
+  color: #2563eb;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.education-content h3 {
+  color: #0f172a;
+  font-size: 1.2rem;
+  margin-bottom: 7px;
+}
+
+.education-content h4 {
+  color: #475569;
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+.education-content p {
+  color: #64748b;
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.education-content .education-grade {
+  color: #2563eb;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+@media (max-width: 550px) {
+  .education-card {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 20px;
+  }
+}

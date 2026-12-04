@@ -1,0 +1,62 @@
+
+/* Main application layout */
+
+main {
+  width: 100%;
+  min-height: 70vh;
+}
+
+/* Common page layout */
+
+.page-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 70px 0;
+}
+
+.section-title {
+  font-size: 2.3rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.section-subtitle {
+  color: #64748b;
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 1rem;
+}
+
+/* Common buttons */
+
+.primary-btn {
+  display: inline-block;
+  background: #2563eb;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.primary-btn:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+  .page-container {
+    width: 92%;
+    padding: 45px 0;
+  }
+
+  .section-title {
+    font-size: 1.8rem;
+  }
+}
